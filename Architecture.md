@@ -1,1 +1,1 @@
-Architecture
+![](file:///home/rajashree/Downloads/arch.png)Architecture
