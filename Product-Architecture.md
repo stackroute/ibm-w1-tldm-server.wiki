@@ -5,3 +5,6 @@ We have identified six micro-services with which user interacts through API-gate
 * Channel Service
 * Community Service
 * Message Service
+
+
+![](https://docs.google.com/document/d/1t2Ae9m9X_nNyhzzyWadvDrmNx_9yjZov6iD4c1HSMRM/edit?usp=sharing)
