@@ -6,4 +6,4 @@ We have identified six micro-services with which user interacts through API-gate
 * Community Service
 * Message Service
 
-[Architecture](https://docs.google.com/document/d/1t2Ae9m9X_nNyhzzyWadvDrmNx_9yjZov6iD4c1HSMRM/edit)
+![Architecture Diagram](https://drive.google.com/file/d/12S9ti47zxG8yTBHDRwHvnHWouMD99eDH/view?usp=sharing)
