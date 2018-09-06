@@ -6,4 +6,4 @@ We have identified six micro-services with which user interacts through API-gate
 * Community Service
 * Message Service
 
-![Architecture Diagram](https://files.slack.com/files-pri/TBE97R2G2-FCMBDQ119/arch.png)
+![Architecture Diagram](/home/swamy/Downloads/arch.svg)
