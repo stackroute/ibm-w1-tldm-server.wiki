@@ -1,3 +1,4 @@
+
 # Discovery Service
 We use Netflix-Eureka as a service discovery tool.Eureka server is nothing but a service discovery pattern implementation, where every Microservice is registered and client Microservice looks up Eureka server to get a dependent Microservice to get the job done.
 Eureka Server is a Netflix OSS  product and Spring cloud offers the declarative way to register and invoke service by Java annotation.(@EnableEurekaServer).
@@ -10,5 +11,8 @@ Eureka is a REST (Representational State Transfer) based service that is primari
 We call this service, the Eureka Server. Eureka also comes with a Java-based client component,the Eureka Client, which makes interactions with the service much easier.
 The client also has a built-in load balancer that does basic round-robin load balancing. 
 At Netflix, a much more sophisticated load balancer wraps Eureka to provide weighted load balancing based on several factors like traffic, resource usage, error conditions etc to provide superior resiliency.
+
+![Discovery-service](https://github.com/Rajashree-gano/TLDM-Images/blob/master/Screenshot%20from%202018-09-07%2010-07-04.png)
+
 
 
